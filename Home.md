@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="google-site-verification" content="5b2V5ph3W4EsrGIN2ZEVuR62yTaviTs-jWhFQGpIAXo" />
     <meta charset="UTF-8">
 <meta name="google-site-verification" content="5b2V5ph3W4EsrGIN2ZEVuR62yTaviTs-jWhFQGpIAXo" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
